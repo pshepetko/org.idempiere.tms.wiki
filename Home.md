@@ -4,11 +4,11 @@
 
 ## Description
 -----------
-**org.maximea.tms** - Transport Management plugin for  iDempiere Business Suite ERP/CRM/SCM
+**org.idempiere.tms** - Transport Management plugin for  iDempiere Business Suite ERP/CRM/SCM
 
 ## News
 ------------
-30.04.2019 - [**Freight Costing Calculate added**](https://bitbucket.org/pshepetko/org.maximea.tms/wiki/Freight%20Costing%20Calculate)
+30.04.2019 - [**Freight Costing Calculate added**](https://github.com/pshepetko/org.idempiere.tms/wiki/Freight%20Costing%20Calculate)
 
 Features
 ------------

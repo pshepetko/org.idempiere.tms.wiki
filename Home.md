@@ -14,7 +14,7 @@ Features
 ------------
 - Repository: https://github.com/pshepetko/org.idempiere.tms
 - License: GPL 2
-- Version: 1.0.1a
+- Version: 2.0.2b
 
 
 ## Contributors
